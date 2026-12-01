@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Знак GeekTimer на сетке 64 × 64, вписанный в безопасную зону адаптивной иконки -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.84375"
+        android:scaleY="0.84375"
+        android:translateX="27"
+        android:translateY="28">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M32,11 A23,23 0 1,1 14.13,19.53"
+            android:strokeWidth="6"
+            android:strokeColor="#A4F46A"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M32,19 L32,35 L43,42"
+            android:strokeWidth="5.5"
+            android:strokeColor="#A4F46A"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M26,4 L38,4"
+            android:strokeWidth="5"
+            android:strokeColor="#A4F46A"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

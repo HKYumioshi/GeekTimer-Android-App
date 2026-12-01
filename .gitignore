@@ -1,0 +1,22 @@
+# Кэши Gradle и Kotlin, результаты сборки всех модулей
+.gradle/
+.kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Локальные настройки Android Studio и файлы системы
+/local.properties
+/.idea/
+*.iml
+/captures/
+.DS_Store
+Thumbs.db
+
+# Ключи подписи и локальные файлы с паролями
+*.jks
+*.keystore
+keystore.properties
+key.properties
