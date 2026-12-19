@@ -10,7 +10,7 @@
 ## Как собрать
 
 1. Установи Android Studio (последнюю версию с developer.android.com/studio).
-2. Распакуй архив и открой папку `GeekTimer` через **File → Open** (предварительно удали папку not_app).
+2. Распакуй архив и открой папку `GeekTimer` через **File → Open** (предварительно удали папки not_app и project_readme).
 3. Дождись синхронизации Gradle (первый раз 5–15 минут, нужен интернет).
 4. **Build → Build App Bundle(s) / APK(s) → Build APK(s)**.
 5. Готовый файл: `app/build/outputs/apk/debug/app-debug.apk`.
