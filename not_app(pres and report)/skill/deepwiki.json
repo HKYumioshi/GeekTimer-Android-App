@@ -1,0 +1,25 @@
+{
+  "request": {
+    "name": "read_wiki_structure",
+    "arguments": {
+      "repoName": "android/compose-samples"
+    }
+  },
+  "response": {
+    "_meta": {
+      "fastmcp": {
+        "wrap_result": true
+      }
+    },
+    "content": [
+      {
+        "text": "Available pages for android/compose-samples:\n\n- 1 Overview\n- 2 Build System and Dependency Management\n  - 2.1 Version Catalog System\n  - 2.2 Gradle Build Configuration\n  - 2.3 Gradle Wrapper Configuration\n- 3 CI/CD Pipeline\n- 4 Sample Applications\n  - 4.1 JetNews\n    - 4.1.1 JetNews UI Architecture\n    - 4.1.2 JetNews Glance Widget\n  - 4.2 Jetsnack\n    - 4.2.1 Jetsnack Custom Design System\n    - 4.2.2 Jetsnack Shared Element Transitions\n  - 4.3 Reply\n    - 4.3.1 Reply Adaptive Layout System\n  - 4.4 Jetchat\n    - 4.4.1 Jetchat User Input System\n    - 4.4.2 Jetchat Conversation Architecture\n  - 4.5 JetLagged\n  - 4.6 Jetcaster\n    - 4.6.1 Jetcaster Redux Architecture\n    - 4.6.2 Jetcaster Adaptive UI\n- 5 Shared Architecture Patterns\n  - 5.1 UI State Management Patterns\n  - 5.2 Adaptive and Responsive UI Design\n  - 5.3 Navigation Patterns\n- 6 Testing Infrastructure",
+        "type": "text"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "result": "Available pages for android/compose-samples:\n\n- 1 Overview\n- 2 Build System and Dependency Management\n  - 2.1 Version Catalog System\n  - 2.2 Gradle Build Configuration\n  - 2.3 Gradle Wrapper Configuration\n- 3 CI/CD Pipeline\n- 4 Sample Applications\n  - 4.1 JetNews\n    - 4.1.1 JetNews UI Architecture\n    - 4.1.2 JetNews Glance Widget\n  - 4.2 Jetsnack\n    - 4.2.1 Jetsnack Custom Design System\n    - 4.2.2 Jetsnack Shared Element Transitions\n  - 4.3 Reply\n    - 4.3.1 Reply Adaptive Layout System\n  - 4.4 Jetchat\n    - 4.4.1 Jetchat User Input System\n    - 4.4.2 Jetchat Conversation Architecture\n  - 4.5 JetLagged\n  - 4.6 Jetcaster\n    - 4.6.1 Jetcaster Redux Architecture\n    - 4.6.2 Jetcaster Adaptive UI\n- 5 Shared Architecture Patterns\n  - 5.1 UI State Management Patterns\n  - 5.2 Adaptive and Responsive UI Design\n  - 5.3 Navigation Patterns\n- 6 Testing Infrastructure"
+    }
+  }
+}
